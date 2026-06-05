@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>News Portal Dashboard</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+/>
+
+</head>
+
+<body class="bg-gray-950 text-white">
+
+<div class="flex min-h-screen">
+
+    <!-- Sidebar -->
+    <aside class="w-72 bg-black border-r border-gray-800">
+
+        <div class="p-6 border-b border-gray-800">
+            <h1 class="text-2xl font-bold">
+                <span class="text-blue-500">News</span>
+                <span class="text-red-500">Portal</span>
+            </h1>
+        </div>
+
+        <nav class="p-4 space-y-2">
+
+            <a href="#" class="flex items-center gap-3 p-3 rounded-xl bg-blue-600">
+                <i class="fa-solid fa-chart-line"></i>
+                Dashboard
+            </a>
+
+            <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-gray-800 transition">
+                <i class="fa-solid fa-newspaper"></i>
+                News
+            </a>
+
+            <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-gray-800 transition">
+                <i class="fa-solid fa-layer-group"></i>
+                Categories
+            </a>
+
+            <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-gray-800 transition">
+                <i class="fa-solid fa-image"></i>
+                Media
+            </a>
+
+            <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-gray-800 transition">
+                <i class="fa-solid fa-users"></i>
+                Users
+            </a>
+
+            <a href="#" class="flex items-center gap-3 p-3 rounded-xl hover:bg-gray-800 transition">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- Main -->
+    <main class="flex-1">
+
+        <!-- Navbar -->
+        <header class="bg-black border-b border-gray-800 px-8 py-4">
+            <div class="flex justify-between items-center">
+
+                <div>
+                    <h2 class="text-2xl font-bold">
+                        Dashboard
+                    </h2>
+                </div>
+
+                <div class="flex items-center gap-4">
+
+                    <button
+                    class="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-lg font-medium">
+                        + Add News
+                    </button>
+
+                    <img
+                    src="https://i.pravatar.cc/150"
+                    class="w-10 h-10 rounded-full"
+                    alt=""
+                    />
+
+                </div>
+
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="p-8">
+
+            <!-- Stats -->
+            <div class="grid md:grid-cols-4 gap-6 mb-8">
+
+                <div class="bg-black border border-gray-800 rounded-2xl p-6">
+                    <p class="text-gray-400">Total News</p>
+                    <h3 class="text-3xl font-bold mt-2">1,254</h3>
+                </div>
+
+                <div class="bg-black border border-gray-800 rounded-2xl p-6">
+                    <p class="text-gray-400">Published</p>
+                    <h3 class="text-3xl font-bold text-green-500 mt-2">1,050</h3>
+                </div>
+
+                <div class="bg-black border border-gray-800 rounded-2xl p-6">
+                    <p class="text-gray-400">Drafts</p>
+                    <h3 class="text-3xl font-bold text-yellow-500 mt-2">120</h3>
+                </div>
+
+                <div class="bg-black border border-gray-800 rounded-2xl p-6">
+                    <p class="text-gray-400">Views</p>
+                    <h3 class="text-3xl font-bold text-red-500 mt-2">2.5M</h3>
+                </div>
+
+            </div>
+
+            <!-- Table Section -->
+            <div class="bg-black border border-gray-800 rounded-2xl">
+
+                <div class="p-6 border-b border-gray-800">
+
+                    <div class="flex justify-between items-center">
+
+                        <h3 class="text-xl font-bold">
+                            News Management
+                        </h3>
+
+                        <input
+                        type="text"
+                        placeholder="Search news..."
+                        class="bg-gray-900 border border-gray-700 rounded-lg px-4 py-2 outline-none focus:border-blue-500"
+                        />
+
+                    </div>
+
+                </div>
+
+                <div class="overflow-x-auto">
+
+                    <table class="w-full">
+
+                        <thead class="bg-gray-900">
+
+                            <tr>
+                                <th class="text-left p-4">ID</th>
+                                <th class="text-left p-4">Title</th>
+                                <th class="text-left p-4">Category</th>
+                                <th class="text-left p-4">Author</th>
+                                <th class="text-left p-4">Status</th>
+                                <th class="text-left p-4">Date</th>
+                                <th class="text-left p-4">Actions</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr class="border-t border-gray-800 hover:bg-gray-900">
+
+                                <td class="p-4">#001</td>
+
+                                <td class="p-4">
+                                    Budget 2083/84 Announced
+                                </td>
+
+                                <td class="p-4">
+                                    Economy
+                                </td>
+
+                                <td class="p-4">
+                                    Admin
+                                </td>
+
+                                <td class="p-4">
+                                    <span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm">
+                                        Published
+                                    </span>
+                                </td>
+
+                                <td class="p-4">
+                                    03 Jun 2026
+                                </td>
+
+                                <td class="p-4">
+                                    <div class="flex gap-2">
+
+                                        <button
+                                        class="bg-blue-600 px-3 py-2 rounded-lg">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button
+                                        class="bg-red-600 px-3 py-2 rounded-lg">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+
+                                        <button
+                                        class="bg-green-600 px-3 py-2 rounded-lg">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                    </div>
+                                </td>
+
+                            </tr>
+
+                            <tr class="border-t border-gray-800 hover:bg-gray-900">
+
+                                <td class="p-4">#002</td>
+
+                                <td class="p-4">
+                                    Banking Sector Reform
+                                </td>
+
+                                <td class="p-4">
+                                    Banking
+                                </td>
+
+                                <td class="p-4">
+                                    Editor
+                                </td>
+
+                                <td class="p-4">
+                                    <span class="bg-yellow-500/20 text-yellow-400 px-3 py-1 rounded-full text-sm">
+                                        Draft
+                                    </span>
+                                </td>
+
+                                <td class="p-4">
+                                    02 Jun 2026
+                                </td>
+
+                                <td class="p-4">
+                                    <div class="flex gap-2">
+
+                                        <button class="bg-blue-600 px-3 py-2 rounded-lg">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+
+                                        <button class="bg-red-600 px-3 py-2 rounded-lg">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+
+                                        <button class="bg-green-600 px-3 py-2 rounded-lg">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+
+                                    </div>
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
