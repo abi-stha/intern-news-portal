@@ -5,6 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Nepal Scan</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+      integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
 
     <link
       rel="stylesheet"
@@ -13,10 +25,9 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    
 
     <style>
-      .ham-open .line-1 {
+      /* .ham-open .line-1 {
         transform: translateY(6px) rotate(45deg);
       }
       .ham-open .line-2 {
@@ -25,7 +36,7 @@
       }
       .ham-open .line-3 {
         transform: translateY(-6px) rotate(-45deg);
-      }
+      } */
       .ham-line {
         display: block;
         width: 16px;
@@ -59,10 +70,10 @@
         z-index: 1;
       }
 
-      .navMenu {
+      /* .navMenu {
         translate: 320px 0px;
         transition: linear;
-      }
+      } */
     </style>
   </head>
   <body class="bg-gray-900 min-h-screen relative">
@@ -81,7 +92,7 @@
           />
 
           <button
-            onclick="asideMenu()"
+            id="close"
             class="w-10 h-10 rounded-full bg-gray-900 hover:bg-red-600 transition flex items-center justify-center"
           >
             <i class="fa-solid fa-xmark"></i>
@@ -115,7 +126,9 @@
             </a>
 
             <ul class="mt-3 ml-4 space-y-2 text-gray-300">
-              <li><a href="/index2.html" class="hover:text-white">ब्रेकिङ</a></li>
+              <li>
+                <a href="/index2.html" class="hover:text-white">ब्रेकिङ</a>
+              </li>
               <li><a href="#" class="hover:text-white">सुरक्षा / अपराध</a></li>
               <li><a href="#" class="hover:text-white">अदालत</a></li>
               <li><a href="#" class="hover:text-white">प्रशासन</a></li>
@@ -155,7 +168,9 @@
 
             <ul class="mt-3 ml-4 space-y-2 text-gray-300">
               <li><a href="#" class="hover:text-white">बिजनेस</a></li>
-              <li><a href="/index2.html" class="hover:text-white">सेयर बजार</a></li>
+              <li>
+                <a href="/index2.html" class="hover:text-white">सेयर बजार</a>
+              </li>
               <li><a href="#" class="hover:text-white">बैंक / वित्तीय</a></li>
               <li><a href="#" class="hover:text-white">बजारमा नयाँ</a></li>
             </ul>
@@ -246,7 +261,6 @@
             aria-label="Toggle menu"
             aria-expanded="false"
             class="w-[38px] h-[38px] rounded-[10px] bg-white/[0.06] border border-white/10 flex items-center justify-center cursor-pointer hover:bg-white/[0.13] hover:border-white/20 active:scale-95 transition-all"
-            onclick="asideMenu()"
           >
             <div id="ham-lines" class="flex flex-col gap-[4px]">
               <span class="ham-line line-1"></span>
@@ -258,7 +272,7 @@
         </div>
         <!-- CENTER: Logo -->
         <div class="flex items-center gap-[10px] justify-center no-underline">
-          <a href="">
+          <a href="/index.html">
             <img
               src="	https://bgkhabar.com/wp-content/uploads/2025/08/Logo_final_v-copy.png"
               class="w-[120px] h-[120px]"
@@ -385,7 +399,10 @@
                 stroke-linecap="round"
                 stroke-linejoin="round"
               />
-              <polygon points="9.75,15.02 15.5,11.75 9.75,8.48" fill="#FF0000" />
+              <polygon
+                points="9.75,15.02 15.5,11.75 9.75,8.48"
+                fill="#FF0000"
+              />
             </svg>
           </a>
           <!-- Divider -->
@@ -433,7 +450,7 @@
       <section class="featured-video-section">
         <div class="featured-yt-video">
           <div class="video-wrapper">
-            <iframe
+            <!-- <iframe
               id="youtube-player"
               frameborder="0"
               allowfullscreen=""
@@ -450,7 +467,26 @@
               title="LIVE आर्थिक वर्ष २०८३/८४ को बजेट प्रस्तुत गर्दै अर्थमन्त्री डा स्वर्णिम वाग्ले"
               width="100%"
               height="100%"
-              src="https://www.youtube.com/embed/6Dsd6VrRX6o?autoplay=1&amp;controls=0&amp;modestbranding=1&amp;rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;mute=1&amp;loop=1&amp;playlist=6Dsd6VrRX6o&amp;fs=0&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fwww.nepallead.com&amp;widgetid=1&amp;forigin=https%3A%2F%2Fwww.nepallead.com%2F&amp;aoriginsup=1&amp;gporigin=https%3A%2F%2Fwww.google.com%2F&amp;vf=3"
+              src=""
+            ></iframe> -->
+            <iframe
+              id="youtube-player"
+              width="100%"
+              height="100%"
+              src="https://www.youtube.com/embed/b3xWFTRWHEI?autoplay=1&mute=1&controls=1&loop=1&playlist=b3xWFTRWHEI"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
             ></iframe>
           </div>
           <div class="overlay"></div>
@@ -467,7 +503,7 @@
     </section>
 
     <!-- //थप समाचार -->
-    <section class="container mx-auto my-8">
+    <section class="container mx-auto my-8 animate">
       <div class="grid lg:grid-cols-3 gap-6">
         <!-- Main Content -->
         <div class="lg:col-span-2">
@@ -637,7 +673,7 @@
 
     <!-- // अन्तर्राष्ट्रिय बैंकिङ -->
     <section
-      class="container mx-auto bg-white rounded-2xl border border-gray-100 shadow-sm my-8 p-6"
+      class="container mx-auto bg-white rounded-2xl border border-gray-100 shadow-sm my-8 p-6 animate1"
     >
       <!-- Header -->
       <div class="flex items-center justify-between mb-6">
@@ -802,7 +838,7 @@
 
     <!-- // अटो-मार्केट -->
     <section
-      class="container mx-auto bg-blue-50 rounded-2xl border border-gray-100 shadow-sm my-8 p-6"
+      class="container mx-auto animate2 bg-blue-50 rounded-2xl border border-gray-100 shadow-sm my-8 p-6"
     >
       <!-- Header -->
       <div class="flex items-center justify-between mb-5">
@@ -961,7 +997,9 @@
     </section>
 
     <!-- // बैंकिङ करियर -->
-    <section class="container mx-auto bg-white rounded-2xl shadow-lg my-8 p-6">
+    <section
+      class="container mx-auto bg-white animate3 rounded-2xl shadow-lg my-8 p-6"
+    >
       <!-- Section Header -->
       <div class="flex items-center justify-between mb-4">
         <h3 class="text-2xl font-bold border-l-4 border-blue-600 pl-3">
@@ -1080,7 +1118,7 @@
     </section>
 
     <!-- // footer section -->
-    <section class="bg-gray-900 py-12 px-4">
+    <section class="bg-gray-900 animate4 py-12 px-4">
       <footer
         class="container mx-auto bg-gradient-to-r from-gray-950 to-gray-800 rounded-2xl shadow-2xl p-8"
       >
@@ -1216,38 +1254,189 @@
     </section>
 
     <script>
-      // Hamburger toggle
+      // =========================
+      // MENU
+      // =========================
+
+      const menu = document.getElementById("menu");
       const hamBtn = document.getElementById("ham-btn");
-      const hamLines = document.getElementById("ham-lines");
+      const closeBtn = document.getElementById("close");
+
+      let menuOpen = false;
+
+      // Initial position
+      gsap.set(menu, {
+        x: -320,
+      });
+
+      // Open Menu
+      function openMenu() {
+        if (menuOpen) return;
+
+        gsap.to(menu, {
+          x: 320,
+          duration: 0.5,
+          ease: "power4.out",
+        });
+
+        menuOpen = true;
+        hamBtn.setAttribute("aria-expanded", "true");
+      }
+
+      // Close Menu
+      function closeMenu() {
+        if (!menuOpen) return;
+
+        gsap.to(menu, {
+          x: -320,
+          duration: 0.5,
+          ease: "power4.out",
+        });
+
+        menuOpen = false;
+        hamBtn.setAttribute("aria-expanded", "false");
+      }
+
+      // Toggle Menu
       hamBtn.addEventListener("click", () => {
-        const open = hamLines.classList.toggle("ham-open");
-        hamBtn.setAttribute("aria-expanded", String(open));
-      });
-
-      // Search toggle
-      const searchBtn = document.getElementById("search-btn");
-      const searchBar = document.getElementById("search-bar");
-      const searchInput = document.getElementById("search-input");
-      searchBtn.addEventListener("click", () => {
-        const isHidden = searchBar.classList.contains("hidden");
-        searchBar.classList.toggle("hidden", !isHidden);
-        searchBar.classList.toggle("flex", isHidden);
-        if (isHidden) searchInput.focus();
-      });
-
-      // Close search on outside click
-      document.addEventListener("click", (e) => {
-        if (!searchBtn.contains(e.target) && !searchBar.contains(e.target)) {
-          searchBar.classList.add("hidden");
-          searchBar.classList.remove("flex");
+        if (menuOpen) {
+          closeMenu();
+        } else {
+          openMenu();
         }
       });
 
+      // Close Button
+      closeBtn.addEventListener("click", () => {
+        closeMenu();
+      });
 
-        //aside function
-      function asideMenu() {
-        document.getElementById("menu").classList.toggle("navMenu");
+      // Click Outside to Close
+      document.addEventListener("click", (e) => {
+        if (
+          menuOpen &&
+          !menu.contains(e.target) &&
+          !hamBtn.contains(e.target)
+        ) {
+          closeMenu();
+        }
+      });
+
+      // ESC Key
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeMenu();
+        }
+      });
+
+      // =========================
+      // OPTIONAL HAMBURGER ANIMATION
+      // =========================
+
+      const hamLines = document.getElementById("ham-lines");
+
+      hamBtn.addEventListener("click", () => {
+        hamLines.classList.toggle("ham-open");
+      });
+
+      // =========================
+      // OPTIONAL SEARCH BUTTON
+      // (Only if these elements exist)
+      // =========================
+
+      const searchBtn = document.getElementById("search-btn");
+      const searchBar = document.getElementById("search-bar");
+      const searchInput = document.getElementById("search-input");
+
+      if (searchBtn && searchBar && searchInput) {
+        searchBtn.addEventListener("click", () => {
+          searchBar.classList.toggle("hidden");
+
+          if (!searchBar.classList.contains("hidden")) {
+            searchInput.focus();
+          }
+        });
+
+        document.addEventListener("click", (e) => {
+          if (!searchBtn.contains(e.target) && !searchBar.contains(e.target)) {
+            searchBar.classList.add("hidden");
+          }
+        });
       }
+
+      gsap.from(".animate", {
+        y: 200,
+        opacity:0,
+        // stagger:1,
+        scrollTrigger: {
+          trigger: ".animate",
+          scroller: "body",
+          // markers: true,
+          start: "top 60%",
+          end: "top 30%",
+          scrub: true,
+        },
+      });
+      gsap.from(".animate1", {
+        y: 200,
+          opacity:0,
+        // stagger:1,
+        scrollTrigger: {
+          trigger: ".animate1",
+          scroller: "body",
+          // markers: true,
+          start: "top 60%",
+          end: "top 30%",
+          scrub: true,
+        },
+      });
+      gsap.from(".animate2", {
+        y: 200,
+          opacity:0,
+        // stagger: 1,
+        scrollTrigger: {
+          trigger: ".animate2",
+          scroller: "body",
+          // markers: true,
+          start: "top 60%",
+          end: "top 30%",
+          scrub: true,
+        },
+      });
+      gsap.from(".animate3", {
+        y: 200,
+          opacity:0,
+        // stagger:1,
+        scrollTrigger: {
+          trigger: ".animate3",
+          scroller: "body",
+          // markers: true,
+          start: "top 60%",
+          end: "top 30%",
+          scrub: true,
+        },
+      });
+      // gsap.from(".animate4",{
+      //   y:300,
+      //   stagger:1,
+      //   scrollTrigger:{
+      //     trigger:".animate4",
+      //     scroller:"body",
+      //     // markers:false,
+      //     start:'top 60%',
+      //     end:'top 30%',
+      //     scrub:true,
+
+      //   }
+      // })
+
+      // =========================
+      // DEBUG
+      // =========================
+
+      console.log("Menu Loaded");
+      console.log(menu);
+      console.log(hamBtn);
     </script>
   </body>
 </html>
